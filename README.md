@@ -19,7 +19,7 @@ Project write-ups are on <b><a href="https://zoocasso.github.io">zoocasso.github
 
 **Data & backend** · from sources to operations
 
-<a href="https://zoocasso.github.io/en/#systems"><img src="docs/data-path.png" alt="The path data takes, and the tools I have used at each stage: sources, collection, storage, processing, serving and operations, with the tools under each stage. Main languages: Python and SQL" width="100%"></a>
+<a href="https://zoocasso.github.io/en/#work"><img src="docs/data-path.png" alt="The path data takes, and the tools I have used at each stage: sources, collection, storage, processing, serving and operations, with the tools under each stage. Main languages: Python and SQL" width="100%"></a>
 
 The systems I built follow this path; on my site each one is drawn stage by stage, with my own part marked.
 
@@ -27,7 +27,7 @@ The systems I built follow this path; on my site each one is drawn stage by stag
 
 **Research** · a lens array lab in the browser (RIM, ICMV 2026 Best Poster Award)
 
-<a href="https://zoocasso.github.io/en/research/"><img src="docs/research-lab.webp" alt="Lens array lab on my site: a 3D scene captured through an array of tiny cameras, rearranged, and reconstructed sharp at the monkey head's depth, with English and Japanese captions" width="100%"></a>
+<a href="https://zoocasso.github.io/en/research/lab/"><img src="docs/research-lab.webp" alt="Lens array lab on my site: a 3D scene captured through an array of tiny cameras, rearranged, and reconstructed sharp at the monkey head's depth, with English and Japanese captions" width="100%"></a>
 
 A scene is captured through a lens array and rebuilt at any depth; the lab on my site runs in the browser.
 
@@ -67,8 +67,8 @@ Photos taken in the dark or in haze are made clear one image at a time; below, a
 | KISTI data platform (company code, not public) | Collection, loading and serving for a KISTI public R&D platform: data from a distributed crawling farm of laptops, model batches and a FastAPI admin interface; DB schema, backend integration and frontend wiring for the Java Spring prototype web app | Python, Selenium, MySQL, FastAPI, Java Spring, KeyBERT | [details](https://zoocasso.github.io/en/work/kisti/) |
 | Image-data pipeline, joint research with Hitachi (lab code, not public) | Written from scratch: machine-vision camera control (Spinnaker SDK / PySpin), capture, dataset preprocessing and a PyQt GUI for non-developer researchers; deployed on site in the Netherlands (Sep–Oct 2026) | Python, PySpin, PyQt | [details](https://zoocasso.github.io/en/work/hitachi/) |
 | [bio_fastapi](https://github.com/zoocasso/bio_fastapi) | Genomic variant annotation & risk reports: genotypes joined to public references in four SQL stages; JSON API and HTML viewer, tested on SQLite and MySQL 8.0/8.4 (Vision Inside, 2022–2023) | FastAPI, SQLAlchemy, MySQL, Docker | [details](https://zoocasso.github.io/en/work/genomics/) |
-| [ray-based-inverse-mapping](https://github.com/zoocasso/ray-based-inverse-mapping) | Code for my ICMV 2026 (Best Poster Award) and ICCAS 2026 papers: lens array images rearranged into views without interpolation (RIM), improving reconstruction quality and detection in the paper's experiments, and its inverse synthesizing the elemental images of any virtual lens array (iRIM); 13 tests | Python, NumPy, OpenCV, Blender | [details](https://zoocasso.github.io/en/research/rim/) |
-| [origin-point-optimization-vcr](https://github.com/zoocasso/origin-point-optimization-vcr) | Code for my ITC-CSCC 2025/2026 papers: origin point computed from camera parameters, cutting processing time sharply with the same image quality in the paper's experiments | Python, NumPy, CuPy | [details](https://zoocasso.github.io/en/research/origin-point/) |
+| [ray-based-inverse-mapping](https://github.com/zoocasso/ray-based-inverse-mapping) | Code for my ICMV 2026 (Best Poster Award) and ICCAS 2026 papers: lens array images rearranged into views without interpolation (RIM), improving reconstruction quality and detection in the paper's experiments, and its inverse synthesizing the elemental images of any virtual lens array (iRIM); 13 tests | Python, NumPy, OpenCV, Blender | [details](https://zoocasso.github.io/en/research/lens-array/#papers) |
+| [origin-point-optimization-vcr](https://github.com/zoocasso/origin-point-optimization-vcr) | Code for my ITC-CSCC 2025/2026 papers: origin point computed from camera parameters, cutting processing time sharply with the same image quality in the paper's experiments | Python, NumPy, CuPy | [details](https://zoocasso.github.io/en/research/lens-array/#papers) |
 | [depth-estimation-using-vcr-algorithm-matlab](https://github.com/zoocasso/depth-estimation-using-vcr-algorithm-matlab) | 2022 course project where the research started: object depth from integral images, VCR at candidate depths + FFT correlation filters; tested in Octave | MATLAB, Octave | – |
 | [realtime-vision-xr-device](https://github.com/zoocasso/realtime-vision-xr-device) | Fog removal and low-light recovery on an XR headset, 2024 XR Device Content Makerthon (team 3DOS: owned all development and the stage demo; slides) | C++, OpenCV, Unity | – |
 | [rhythm-game-server](https://github.com/zoocasso/rhythm-game-server) | Play-log ingestion API of a community rhythm game (2023–2024): owned the server, database and security and ran it as a live service through traffic surges on update days; the code here adds transactions, input validation, tests and CI | FastAPI, SQLAlchemy, MySQL, Docker, AWS, Cloudflare | [details](https://zoocasso.github.io/en/work/game-server/) |
@@ -77,7 +77,7 @@ Photos taken in the dark or in haze are made clear one image at a time; below, a
 
 ## Publications & Research
 
-Write-ups on the site: [RIM and iRIM](https://zoocasso.github.io/en/research/rim/) · [Origin point optimization](https://zoocasso.github.io/en/research/origin-point/)<br>
+Write-up on the site: [RIM, iRIM and origin point optimization](https://zoocasso.github.io/en/research/lens-array/#papers)<br>
 Code: [RIM and iRIM](https://github.com/zoocasso/ray-based-inverse-mapping) · [Origin point optimization](https://github.com/zoocasso/origin-point-optimization-vcr)
 
 | Status | Venue | Paper Title |
