@@ -25,11 +25,11 @@ The systems I built follow this path; on my site each one is drawn stage by stag
 
 <br>
 
-**Research** · a lens array lab in the browser (RIM, ICMV 2026 Best Poster Award)
+**Research** · a lens array lab in the browser
 
-<a href="https://zoocasso.github.io/en/research/lab/"><img src="docs/research-lab.webp" alt="Lens array lab on my site: a 3D scene captured through an array of tiny cameras, rearranged, and reconstructed sharp at the monkey head's depth, with English and Japanese captions" width="100%"></a>
+<a href="https://zoocasso.github.io/en/research/lab/"><img src="docs/research-lab.webp" alt="Lens array lab on my site: clicking the plant, then the sign, refocuses one lens array photo on each, and the graph marks the distance where the 64 views line up best" width="100%"></a>
 
-A scene is captured through a lens array and rebuilt at any depth; the lab on my site runs in the browser.
+One lens array photo, refocused wherever you click: the lab finds the distance where its 64 views line up best. My RIM method (ICMV 2026 Best Poster Award) raises the resolution of these views.
 
 <br>
 
