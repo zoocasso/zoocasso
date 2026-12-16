@@ -2,8 +2,7 @@
 
 ### Data engineer · 3D vision research
 
-I build data systems from scratch (collection, storage, APIs, deployment) and put them into real use.<br>
-2 years 5 months in industry · Master's at Kyushu Institute of Technology, graduating March 2027 · Business-level Japanese
+2 years 5 months in industry · Master's, Kyushu Institute of Technology (March 2027)
 
 <a href="https://zoocasso.github.io"><img src="https://img.shields.io/badge/Portfolio-zoocasso.github.io-C9A45C?style=flat-square&logo=GitHubPages&logoColor=black"/></a>
 <a href="https://github.com/zoocasso/zoocasso/blob/main/cv_hyeongjulee.pdf"><img src="https://img.shields.io/badge/CV-PDF-57606A?style=flat-square"/></a>
@@ -12,54 +11,36 @@ I build data systems from scratch (collection, storage, APIs, deployment) and pu
 
 </div>
 
-### What I have built
-
-- **Data platform for KISTI** · 2022–24<br>
-  As the contractor's **sole data engineer**: crawlers and public procurement APIs into a central MySQL, three analysis models, and a FastAPI service with admin pages for KISTI researchers. The project led to a full-scale follow-on contract. [Write-up](https://zoocasso.github.io/en/work/kisti/)
-- **Dataset program for joint research with Hitachi** · 2025–<br>
-  Rebuilt from scratch: multi-camera machine-vision capture, measurement and preprocessing in one Python pipeline, run from a GUI without a developer. **Deployed on site in the Netherlands** (2026). [Write-up](https://zoocasso.github.io/en/work/hitachi/)
-- **Live game server** · 2023–24<br>
-  Server, database and security for a community rhythm game: **about 2,000 players online at update-day peaks**, about 300 on average. FastAPI in Docker on AWS EC2, MySQL on RDS, Cloudflare WAF. [Code](https://github.com/zoocasso/rhythm-game-server) · [Write-up](https://zoocasso.github.io/en/work/game-server/)
-- **Genomic variant reports** · 2022–23<br>
-  Raw sequencing reads to variant calls, joined to **four public databases** in SQL to show risk and evidence. FastAPI, deployed with Docker through a registry I set up. [Code](https://github.com/zoocasso/bio_fastapi) · [Write-up](https://zoocasso.github.io/en/work/genomics/)
-
-| Collect | Store | Process | Serve | Operate |
-|:--|:--|:--|:--|:--|
-| `Selenium` `BeautifulSoup` `REST APIs` `PySpin` | `MySQL` `AWS RDS` `SQLAlchemy` | `SQL` `pandas` `scikit-learn` `OpenCV` | `FastAPI` `Java Spring` `PyQt` | `Docker` `Harbor` `AWS EC2` `Cloudflare` `Linux` |
-
-### Research: 3D vision from a single lens-array photo
-
-Training-free methods that make 3D reconstruction from one lens-array photo sharper and faster.<br>
-**4 first-author papers · ICMV 2026 Best Poster Award** · Rotary Yoneyama Memorial Scholarship (2026)
+### Work
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://zoocasso.github.io/en/research/lens-array/"><img src="docs/realtime-refocus.gif" width="100%" alt="One lens-array photo of a street: focus moves from a person to a stop sign to cars, then a box and a relative depth value appear on each object"></a><br>
-<b>Real-time object depth</b><br>
-Finds objects and estimates each one's relative depth in real time on a desktop GPU, from preprocessed lens-array images. Master's thesis, in preparation.
-</td>
-<td width="50%" valign="top">
-<a href="https://zoocasso.github.io/en/research/enhancement/"><img src="docs/enhance-before-after.gif" width="100%" alt="A nearly black low-light photo of a person in a lab turns into a clear, well-lit result"></a><br>
-<b>Low-light &amp; fog enhancement</b><br>
-My own method that makes dark or foggy images clear.
-</td>
-</tr>
+<tr><td><b><a href="https://zoocasso.github.io/en/work/kisti/">KISTI data platform</a></b></td><td>Contractor's sole data engineer: collection → MySQL → models → API</td><td></td></tr>
+<tr><td><b><a href="https://zoocasso.github.io/en/work/hitachi/">Hitachi joint research</a></b></td><td>Camera-to-dataset program, rebuilt and deployed in the Netherlands</td><td></td></tr>
+<tr><td><b><a href="https://zoocasso.github.io/en/work/game-server/">Game server</a></b></td><td>About 2,000 players online at peak</td><td><a href="https://github.com/zoocasso/rhythm-game-server">code</a></td></tr>
+<tr><td><b><a href="https://zoocasso.github.io/en/work/genomics/">Genomic reports</a></b></td><td>Raw reads → variants → 4 public databases → API</td><td><a href="https://github.com/zoocasso/bio_fastapi">code</a></td></tr>
 </table>
 
-**Try it:** [refocus a lens-array photo in your browser →](https://zoocasso.github.io/en/research/lab/)
+`Python` `SQL` `MySQL` `FastAPI` `Docker` `AWS` `PyTorch` `OpenCV`
+
+### Research
+
+**3D from one lens-array photo** · 4 first-author papers · ICMV 2026 Best Poster Award · [try it →](https://zoocasso.github.io/en/research/lab/)
+
+**Low-light & fog enhancement**, my own method:
+
+<a href="https://zoocasso.github.io/en/research/enhancement/"><img src="docs/enhancement.webp" width="100%" alt="Two photos, each split down the middle: a nearly black low-light photo and a foggy park, with the input on the left half and my result on the right half"></a>
+
+<sub>Photos: SI-HDR (Hanji et al., SIGGRAPH 2022, CC BY 4.0) · O-HAZE (Ancuti et al., CVPRW 2018)</sub>
 
 <details>
-<summary><b>Papers</b>: 4 international conferences, all first author</summary>
+<summary>Papers</summary>
 <br>
 
-| Venue | Paper | |
-|:--|:--|:--|
-| **ICMV 2026** · Budapest | Angular-to-Spatial Information Redistribution via Ray-based Inverse Mapping | **Best Poster Award** · [code](https://github.com/zoocasso/ray-based-inverse-mapping) |
-| **ICCAS 2026** · Sapporo | Virtual Lens Array Synthesis from Multi-View Images via iRIM | Poster · [code](https://github.com/zoocasso/ray-based-inverse-mapping) |
-| **ITC-CSCC 2026** · Bangkok | Accelerated Origin Point Optimization for Volumetric Computational Reconstruction | Oral · [code](https://github.com/zoocasso/origin-point-optimization-vcr) |
-| **ITC-CSCC 2025** · Seoul | Image Enhancement of Volumetric Computational Reconstruction Using Origin Point Optimization | Poster · [code](https://github.com/zoocasso/origin-point-optimization-vcr) |
+<table>
+<tr><td><b>ICMV&nbsp;2026</b></td><td>Angular-to-Spatial Information Redistribution via Ray-based Inverse Mapping</td><td><b>Best&nbsp;Poster&nbsp;Award</b> · <a href="https://github.com/zoocasso/ray-based-inverse-mapping">code</a></td></tr>
+<tr><td><b>ICCAS&nbsp;2026</b></td><td>Virtual Lens Array Synthesis from Multi-View Images via iRIM</td><td><a href="https://github.com/zoocasso/ray-based-inverse-mapping">code</a></td></tr>
+<tr><td><b>ITC&#8209;CSCC&nbsp;2026</b></td><td>Accelerated Origin Point Optimization for Volumetric Computational Reconstruction</td><td>Oral · <a href="https://github.com/zoocasso/origin-point-optimization-vcr">code</a></td></tr>
+<tr><td><b>ITC&#8209;CSCC&nbsp;2025</b></td><td>Image Enhancement of Volumetric Computational Reconstruction Using Origin Point Optimization</td><td><a href="https://github.com/zoocasso/origin-point-optimization-vcr">code</a></td></tr>
+</table>
 
 </details>
-
-<sub>Research tools: Python, PyTorch, NumPy, CuPy, OpenCV, C++ · Images: Stanford Lytro Light Field Archive (Raj et al., 2016) · SI-HDR (Hanji et al., SIGGRAPH 2022, CC BY 4.0)</sub>
