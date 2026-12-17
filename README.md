@@ -30,7 +30,11 @@
 
 <sub>Made with my code ([ray-based-inverse-mapping](https://github.com/zoocasso/ray-based-inverse-mapping)) · Photo: Stanford Lytro Light Field Archive (Raj et al., 2016)</sub>
 
-**Low-light & fog enhancement** · my own method · [results →](https://zoocasso.github.io/en/research/enhancement/)
+**Low-light & fog enhancement** · my own method
+
+<a href="https://zoocasso.github.io/en/research/enhancement/"><img src="docs/enhancement.webp" width="100%" alt="Two photos, each split by a white line: a nearly black low-light photo and a foggy park, with the input on the left and my result on the right"></a>
+
+<sub>Photos: SI-HDR (Hanji et al., SIGGRAPH 2022, CC BY 4.0) · O-HAZE (Ancuti et al., CVPRW 2018)</sub>
 
 <details>
 <summary>Papers</summary>
