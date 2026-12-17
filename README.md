@@ -26,11 +26,11 @@
 
 **3D from one lens-array photo** · 4 first-author papers · ICMV 2026 Best Poster Award · [try it →](https://zoocasso.github.io/en/research/lab/)
 
-**Low-light & fog enhancement**, my own method:
+<a href="https://zoocasso.github.io/en/research/lens-array/"><img src="docs/lens-array.webp" width="100%" alt="Three panels: part of a raw lens-array photo where each small circle is one lens, the same photo refocused on a person with a bicycle in front, and refocused on the stop sign and cars behind"></a>
 
-<a href="https://zoocasso.github.io/en/research/enhancement/"><img src="docs/enhancement.webp" width="100%" alt="Two photos, each split down the middle: a nearly black low-light photo and a foggy park, with the input on the left half and my result on the right half"></a>
+<sub>Made with my code ([ray-based-inverse-mapping](https://github.com/zoocasso/ray-based-inverse-mapping)) · Photo: Stanford Lytro Light Field Archive (Raj et al., 2016)</sub>
 
-<sub>Photos: SI-HDR (Hanji et al., SIGGRAPH 2022, CC BY 4.0) · O-HAZE (Ancuti et al., CVPRW 2018)</sub>
+**Low-light & fog enhancement** · my own method · [results →](https://zoocasso.github.io/en/research/enhancement/)
 
 <details>
 <summary>Papers</summary>
