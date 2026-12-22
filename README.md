@@ -1,6 +1,6 @@
 <div align="center">
 
-### Data engineer · 3D vision research
+### Data engineer · 3D imaging research
 
 2 years 5 months in industry · Master's, Kyushu Institute of Technology (March 2027)
 
@@ -14,8 +14,8 @@
 ### Work
 
 <table>
-<tr><td><b><a href="https://zoocasso.github.io/en/work/kisti/">KISTI data platform</a></b></td><td>Contractor's sole data engineer: collection → MySQL → models → API</td><td></td></tr>
 <tr><td><b><a href="https://zoocasso.github.io/en/work/hitachi/">Hitachi joint research</a></b></td><td>Camera-to-dataset program, rebuilt and deployed in the Netherlands</td><td></td></tr>
+<tr><td><b><a href="https://zoocasso.github.io/en/work/kisti/">KISTI data platform</a></b></td><td>Contractor's sole data engineer: collection → MySQL → models → API</td><td></td></tr>
 <tr><td><b><a href="https://zoocasso.github.io/en/work/game-server/">Game server</a></b></td><td>About 2,000 players online at peak</td><td><a href="https://github.com/zoocasso/rhythm-game-server">code</a></td></tr>
 <tr><td><b><a href="https://zoocasso.github.io/en/work/genomics/">Genomic reports</a></b></td><td>Raw reads → variants → 4 public databases → API</td><td><a href="https://github.com/zoocasso/bio_fastapi">code</a></td></tr>
 </table>
@@ -24,7 +24,7 @@
 
 ### Research
 
-**3D from one lens-array photo** · 4 first-author papers · ICMV 2026 Best Poster Award · [try it →](https://zoocasso.github.io/en/research/lab/)
+**3D from one lens-array photo** · 4 first-author papers · ICMV 2026 Best Poster Award · [try it →](https://zoocasso.github.io/en/research/lens-array/#s3)
 
 <a href="https://zoocasso.github.io/en/research/lens-array/"><img src="docs/lens-array.webp" width="100%" alt="Three panels: part of a raw lens-array photo where each small circle is one lens, the same photo refocused on a person with a bicycle in front, and refocused on the stop sign and cars behind"></a>
 
