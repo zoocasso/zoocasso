@@ -16,7 +16,7 @@
 <table>
 <tr><td><b><a href="https://zoocasso.github.io/en/work/hitachi/">Hitachi joint research</a></b></td><td>Camera-to-dataset program, rebuilt and deployed in the Netherlands</td><td></td></tr>
 <tr><td><b><a href="https://zoocasso.github.io/en/work/kisti/">KISTI data platform</a></b></td><td>Contractor's sole data engineer: collection → MySQL → models → API</td><td></td></tr>
-<tr><td><b><a href="https://zoocasso.github.io/en/work/game-server/">Game server</a></b></td><td>About 2,000 players online at peak</td><td><a href="https://github.com/zoocasso/rhythm-game-server">code</a></td></tr>
+<tr><td><b><a href="https://zoocasso.github.io/en/work/game-server/">Game server</a></b></td><td>Ran the live server and database through update-day traffic surges</td><td><a href="https://github.com/zoocasso/rhythm-game-server">code</a></td></tr>
 <tr><td><b><a href="https://zoocasso.github.io/en/work/genomics/">Genomic reports</a></b></td><td>Raw reads → variants → 4 public databases → API</td><td><a href="https://github.com/zoocasso/bio_fastapi">code</a></td></tr>
 </table>
 
